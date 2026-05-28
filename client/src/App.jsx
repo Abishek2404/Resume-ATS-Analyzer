@@ -8,6 +8,8 @@ import ProtectedRoute from "./components/ProtectedRoute"; // Ensure this is corr
 import Navbar from "./components/Navbar"; // Import Navbar
 import "./App.css";
 
+const API_BASE = import.meta.env.VITE_API_URL || "http://localhost:5000";
+
 const App = () => {
   return (
     <div>
