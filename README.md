@@ -107,6 +107,3 @@ npm run dev
 - The backend serves the React app in production when `NODE_ENV=production`.
 - The analyzer currently uses Gemini/OpenAI for AI-driven resume suggestions.
 
-## License
-
-This project is provided as-is.
